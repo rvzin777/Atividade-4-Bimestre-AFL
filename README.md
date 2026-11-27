@@ -1,2 +1,0 @@
-# Atividade_Listas1
-
